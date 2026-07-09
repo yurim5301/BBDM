@@ -10,6 +10,8 @@ from utils import dict2namespace, get_runner, namespace2dict
 import torch.multiprocessing as mp
 import torch.distributed as dist
 
+from PIL import ImageFile
+ImageFile.LOAD_TRUNCATED_IMAGES = True
 
 def parse_args_and_config():
     parser = argparse.ArgumentParser(description=globals()['__doc__'])
