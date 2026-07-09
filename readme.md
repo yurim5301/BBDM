@@ -113,6 +113,8 @@ VQGAN-4: https://ommer-lab.com/files/latent-diffusion/vq-f4.zip
 VQGAN-8: https://ommer-lab.com/files/latent-diffusion/vq-f8.zip  
 VQGAN-16: https://heibox.uni-heidelberg.de/f/0e42b04e2e904890a9b6/?dl=1
 
+`configs/her2match_config.yaml`(LBBDM-f4)은 VQGAN-4 체크포인트가 `pretrained/vqgan/model.ckpt`에 있어야 함. `bash setup.sh`로 자동 다운로드 가능.
+
 모델은 모두 여기서 찾을 수 있음.
 https://pan.baidu.com/s/1xmuAHrBt9rhj7vMu5HIhvA?pwd=hubb
 
