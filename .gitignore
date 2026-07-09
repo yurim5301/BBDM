@@ -8,8 +8,7 @@ __pycache__/
 env/
 venv/
 
-# Data / checkpoints / outputs (kept local, not versioned)
-/data/
+# Checkpoints / outputs (kept local, not versioned)
 /pretrained/
 /results/
 
